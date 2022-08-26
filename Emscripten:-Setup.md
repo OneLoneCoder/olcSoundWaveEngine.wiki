@@ -60,3 +60,24 @@ TODO: seeking MacOS user to provide documentation here.
 ## Windows
 
 Javidx9 made a video demonstrating how to [install Emscripten on Windows](https://www.youtube.com/watch?v=MrI5kkVY6zk). It was made for the [olcPixelGameEngine](https://github.com/OneLoeCoder/olcPixelGameEngine), but Emscripten is Emscripten and those portions of the video are still relevant.
+
+## Emscripten: Usage
+
+**At this point, regardless of platform, we assume that you have an installed, activated, and working Emscripten environment**
+
+An in-depth explanation of the commands [[can be found here|Emscripten-In-Depth]].
+
+Run the following command:
+```bash
+embuilder build sdl2_mixer libpng zlib
+```
+
+Build with the following command:
+```bash      
+em++ olcSoundWaveEngineExample.cpp -o olcSoundWaveEngineExample.html -sALLOW_MEMORY_GROWTH=1 -sMAX_WEBGL_VERSION=2 -sMIN_WEBGL_VERSION=2 -sUSE_LIBPNG=1 -sUSE_SDL_MIXER=2 -sLLD_REPORT_UNDEFINED  -std=c++17 --preload-file path/to/assets@assets
+```
+
+Test, with the following command:
+```bash
+emrun olcSoundWaveExample.html
+```
