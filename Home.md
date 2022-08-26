@@ -122,7 +122,7 @@ Javidx9 made a video demonstrating how to [install Emscripten on Windows](https:
 
 **At this point, regardless of platform, we assume that you have an installed, activated, and working Emscripten environment**
 
-An in-depth explanation of the commands [can be found here]().
+An in-depth explanation of the commands [[can be found here|Emscripten-In-Depth]].
 
 Run the following command:
 ```bash
