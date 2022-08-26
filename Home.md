@@ -1,7 +1,7 @@
 # Introduction
 > You wanted noise? Well is this loud enough? - javidx9
 
-### What is this?
+## What is this?
 
 olc::SoundWaveEngine is a single file, cross platform audio interface for lightweight applications that just need a bit of easy audio manipulation.
 
@@ -43,9 +43,3 @@ This is defined typically before the header is included in the translation unit 
 #define OLC_SOUNDWAVE
 #include "olcSoundWaveEngine.h"
 ```
-
-### Building
-
-**Windows**
-
-
