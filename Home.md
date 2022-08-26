@@ -11,7 +11,7 @@ Alas, it went underused and began to rot, with many myths circulating that "it d
 
 # Getting Started
 * [Setting up your Environment](#setting-up-your-environment)
-* [Usage](#usage)
+* [Usage](#using-olcsoundwaveengine)
   * [Single-File Projects](#single-file-projects)
   * [Multiple-File Projects](#multiple-file-projects)
 
