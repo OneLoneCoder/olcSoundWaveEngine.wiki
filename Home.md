@@ -19,10 +19,10 @@ Alas, it went underused and began to rot, with many myths circulating that "it d
 
 Currently olcSoundWaveEngine has support on Linux, MacOS, and Windows using various compiler/toolchains, including Emscripten. We've done our best to provide details specific to each platform that we support. (Currently the instructions are evolving as the project matures).
 
-  * [[Linux:-Setup|Linux Setup and Build Instructions]]
-  * [[MacOS:-Setup|MacOS Setup]]
-  * [[Windows:-Setup|Windows Setup and Build Instructions]]
-  * [[Emscripten:-Setup|Emscripten Setup and Build Instructions]]
+  * [[Linux Setup and Build Instructions|Linux:-Setup]]
+  * [[MacOS Setup|MacOS:-Setup]]
+  * [[Windows Setup and Build Instructions|Windows:-Setup]]
+  * [[Emscripten Setup and Build Instructions|Emscripten:-Setup]]
 
 # Using olcSoundWaveEngine
 
