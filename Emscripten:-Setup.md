@@ -1,5 +1,3 @@
-# Emscripten: Set up
-
 > Unfortunately nobody can be told about Emscripten. You have to use it for yourself - Moros1138
 
 ### Linux: Arch and related distributions
