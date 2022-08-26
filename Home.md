@@ -24,7 +24,7 @@ Currently olcSoundWaveEngine has support on Linux, MacOS, and Windows using vari
   * [[Windows Setup and Build Instructions|Windows:-Setup]]
   * [[Emscripten Setup and Build Instructions|Emscripten:-Setup]]
 
-# Using olcSoundWaveEngine
+## Using olcSoundWaveEngine
 
 ### Single-File Projects
 
