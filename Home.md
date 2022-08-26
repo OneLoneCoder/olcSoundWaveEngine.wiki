@@ -28,6 +28,8 @@ Currently olcSoundWaveEngine has support on Linux, MacOS, and Windows using vari
 
 ### Single-File Projects
 
+You can see some examples in [the demos folder of the repository](https://github.com/OneLoneCoder/olcSoundWaveEngine/tree/main/demos).
+
 ```cpp
 TODO: example project code
 ```
