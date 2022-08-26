@@ -1,10 +1,10 @@
-### Linux: Arch and related distributions
+### Arch and related distributions
 
 ```bash
 [user@is_awesome ~]$ sudo pacman -Sy base-devel libpulse
 ```
 
-### Linux: Debian, Ubuntu, and related distributions**
+### Debian, Ubuntu, and related distributions**
 
 ```bash
 [user@is_awesome ~]$ sudo apt update
