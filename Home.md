@@ -9,7 +9,7 @@ It's origins started in the olcNoiseMaker file that accompanied javidx9's "Code-
 
 Alas, it went underused and began to rot, with many myths circulating that "it doesn't work" and "it shouldn't be used". These untruths made javidx9 feel sorry for the poor file, and he decided to breathe some new life into it, in anticipation of new videos!
 
-## Getting Started
+# Getting Started
 * [Setting up your Environment](#setting-up-your-environment)
 * [Usage](#usage)
   * [Single-File Projects](#single-file-projects)
